@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F2EF"/>
+  <ellipse cx="200" cy="338" rx="84" ry="13" fill="#E3D7CE"/>
+  <!-- Faceted Women's White Jasmine & Vanilla Flacon -->
+  <path d="M174 68C174 60 185 54 200 54C215 54 226 60 226 68V106H174V68Z" fill="url(#goldCap)"/>
+  <rect x="182" y="106" width="36" height="14" fill="#D4AF37"/>
+  <path d="M138 140C138 128 152 120 176 120H224C248 120 262 128 262 140L274 282C276 308 256 328 228 328H172C144 328 124 308 126 282L138 140Z" fill="url(#jasmineGlass)" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M148 164H252L261 278C262 298 246 314 224 314H176C154 314 138 298 139 278L148 164Z" fill="url(#jasmineLiquid)"/>
+  <line x1="200" y1="120" x2="200" y2="306" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Gold Medallion Plate -->
+  <circle cx="200" cy="228" r="34" fill="#FAF8F5" fill-opacity="0.92" stroke="#C5962C" stroke-width="2"/>
+  <circle cx="200" cy="228" r="26" stroke="#E5C878" stroke-width="1"/>
+  <path d="M200 212C204 220 212 224 216 228C212 232 204 236 200 244C196 236 188 232 184 228C188 224 196 220 200 212Z" fill="#9E6B00"/>
+  <defs>
+    <linearGradient id="goldCap" x1="174" y1="54" x2="226" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE08D"/>
+      <stop offset="0.5" stop-color="#C9942A"/>
+      <stop offset="1" stop-color="#8F630E"/>
+    </linearGradient>
+    <linearGradient id="jasmineGlass" x1="130" y1="120" x2="270" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F2E6DA"/>
+    </linearGradient>
+    <linearGradient id="jasmineLiquid" x1="200" y1="164" x2="200" y2="314" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+</svg>

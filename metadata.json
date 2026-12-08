@@ -1,0 +1,8 @@
+{
+  "name": "عطر زرین",
+  "description": "پیش‌نمایش فروشگاه اینترنتی عطر زرین— روش انواع عطر و ادکلن زنانه، مردانه و مشترک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
